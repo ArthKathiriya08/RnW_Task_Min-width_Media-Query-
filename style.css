@@ -1,17 +1,19 @@
+/* Mobile First */
+/* Default Mobile Styles */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 body {
     background-color: #EBCEBF;
 }
 
-/* --- nav start ---  */
 
-/* --  */
+/* --- nav start ---  */
+/* Navigation Styles */
 #menu-toggle {
     display: none;
 }
@@ -26,11 +28,10 @@ body {
 nav .mobile {
     position: fixed;
     top: -150%;
-    width: 200%;
+    width: 100%;
     background-color: #f5e1d8;
 }
 
-/* pure CSS hack */
 #menu-toggle:checked~.mobile {
     top: 0;
 }
@@ -43,13 +44,13 @@ nav .mobile a {
 
 .mobile .inp {
     height: 40px;
-    width: 280px;
+    min-width: 280px;
     border: 2px solid #88705F;
     border-radius: 21px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 5%;
+    padding: 18px;
     margin: 20px;
 }
 
@@ -65,8 +66,25 @@ nav .mobile a {
     border: none;
 }
 
-/* --  */
+.menu-btn {
+    display: block;
+    color: #88705F;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 
+nav .mobile {
+    margin: 100px -48px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+/* -- */
+
+/* .-  */
 nav {
     height: 100px;
     width: 100%;
@@ -80,19 +98,16 @@ nav {
     z-index: 9999;
 }
 
-
 .logo img {
-    height: 100px;
+    height: 80px;
 }
 
 .nav-links {
     width: 60%;
     color: #88705F;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
     list-style: none;
     font-size: 20px;
+    display: none;
 }
 
 .nav-links a {
@@ -107,43 +122,33 @@ nav {
 /* --- nav end ---  */
 
 /* --- hero start ---  */
-
 .hero {
     height: 100vh;
     width: 100%;
-    transform: scaleX(-1);
-    clip-path: url(#wave);
-
-    /* top: -20px; */
-    /* position: relative; */
 }
 
 .hero-text {
     height: 100%;
     width: 100%;
-    transform: scaleX(-1);
     background-image: url(img/hero.png);
-    background-position: center;
+    background-position: right;
     background-size: cover;
 }
 
 .text-box {
     height: 100%;
-    width: 500px;
     display: flex;
     justify-content: center;
     flex-direction: column;
-    padding: 6%;
+    padding: 4%;
 }
 
 .text-box .l-1 {
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     font-size: 25px;
     color: rgba(255, 255, 255, 0.528);
 }
 
 .text-box .l-2 {
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     font-size: 70px;
     color: #E4AF94;
 }
@@ -161,11 +166,15 @@ nav {
 
 /* --- hero end ---  */
 
+
+/* --- menu start ---  */
 .menu {
     width: 100%;
     padding: 4%;
 }
 
+
+/* -- m-box-1 --  */
 .m-box-1,
 .m-box-2,
 .m-box-3 {
@@ -188,7 +197,7 @@ nav {
 .m-box-1-title,
 .m-box-2-title,
 .m-box-3-title p {
-    font-size: 20px;
+    font-size: 16px;
     text-align: center;
 }
 
@@ -207,8 +216,7 @@ nav {
 .m-box-1-card .card {
     height: 250px;
     width: 300px;
-    border-radius: 30px;
-
+    border-radius: 40px;
     background-position: center;
     background-size: cover;
 }
@@ -225,6 +233,32 @@ nav {
     background-image: url(img/img-3.jpg);
 }
 
+.card-text{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 40px;
+    color: rgb(231, 229, 229);
+    background-color: rgba(0, 0, 0, 0.547);
+}
+
+.card-text .line{
+    width: 20%;
+    height: 2px;
+    background-color: rgba(205, 205, 205, 0.601);
+}
+
+.card-text p{
+    margin-top: 10px;
+    color: rgba(203, 203, 203, 0.601);
+}
+
+
+/* -- m-box-2 --  */
 .m-box-2,
 .m-box-3 {
     margin-top: 80px;
@@ -233,7 +267,7 @@ nav {
 .m-box-2-card .card {
     width: 290px;
     height: 340px;
-    border-radius: 30px;
+    border-radius: 40px;
     padding: 20px;
     background-color: #d2b5a5a5;
 
@@ -252,7 +286,6 @@ nav {
 .m-box-2-card .card .card-cofimg {
     height: 180px;
     width: 100%;
-
     background-position: center;
     background-size: contain;
     background-repeat: no-repeat;
@@ -290,10 +323,12 @@ nav {
     background-color: #775f5b80;
 }
 
+
+/* -- m-box-3 --  */
 .m-box-3-card .card-3 {
     width: 300px;
     height: 380px;
-    border-radius: 30px;
+    border-radius: 40px;
     padding: 10px;
     background-color: #d2b5a5a5;
     display: flex;
@@ -304,7 +339,7 @@ nav {
 .card-3 .blog-img {
     height: 180px;
     width: 100%;
-    border-radius: 20px;
+    border-radius: 30px;
     background-size: cover;
     background-position: center;
 }
@@ -335,9 +370,11 @@ nav {
     padding: 8px 14px;
     border-radius: 22px;
     background-color: rgba(255, 255, 255, 0.316);
-
 }
 
+/* --- menu end ---  */
+
+/* --- footer start ---  */
 footer {
     color: white;
     width: 100%;
@@ -372,58 +409,32 @@ footer {
     background-color: #7F645B;
 }
 
+/* --- footer end ---  */
 
-@media (max-width: 768px) {
 
-    nav {
-        padding: 0 2%;
-    }
-
-    .logo img {
-        height: 70px;
-    }
-
-    .nav-links {
+/* Tablet */
+@media (min-width: 768px) {
+    .menu-btn {
         display: none;
     }
 
-    .menu-btn {
-        display: block;
-        color: #88705F;
-        width: 20%;
+    .logo img{
+        height: 100px;
+    }
+
+    .nav-links {
         display: flex;
+        justify-content: space-between;
         align-items: center;
-        justify-content: center;
     }
 
-    nav .mobile {
-        margin-top: 100px !important;
-        display: flex;
-        flex-direction: column;
-        width: 100%;
-        margin: 0 -2%;
+    .hero {
+        transform: scaleX(-1);
+        clip-path: url(#wave);
     }
 
-    .text-box {
-        width: 100%;
-    }
-
-    .foo-box-2 {
-        justify-content: flex-start;
-    }
-
-    .foo-bottom {
-        flex-direction: column;
-        gap: 10px;
-    }
-}
-
-@media (max-width: 330px) {
-    .foo-box-1 {
-        flex-direction: column;
-    }
-
-    .foo-bottom {
-        gap: 10px;
+    .hero-text {
+        transform: scaleX(-1);
+        background-position: center;
     }
 }

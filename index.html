@@ -2,6 +2,7 @@
 <html lang="en">
 
 <head>
+    <!-- Page metadata and links -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
@@ -14,8 +15,7 @@
 <body>
     <!-- NAV START -->
     <nav>
-
-        <!-- for mobile -->
+        <!-- Mobile Menu Implementation using Checkbox Hack -->
         <input type="checkbox" id="menu-toggle">
         <label for="menu-toggle" class="menu-btn">☰</label>
         <div class="mobile">
@@ -44,13 +44,9 @@
         </div>
 
     </nav>
-
     <!-- NAV END -->
 
-
-
     <!-- HERO  START-->
-
     <div class="hero">
         <div class="hero-text">
             <div class="text-box">
@@ -59,7 +55,7 @@
                 <div class="shop-btn">Shop now</div>
             </div>
         </div>
-        <!-- curve -->
+        <!-- SVG Wave Shape: Used for the hero section clipping effect -->
         <svg width="0" height="0" style="position:absolute">
             <defs>
                 <clipPath id="wave" clipPathUnits="objectBoundingBox">
@@ -85,19 +81,38 @@
 
     <!-- MENU START -->
     <div class="menu">
+        <!-- Top Categories Section -->
         <div class="m-box-1">
             <div class="m-box-1-title">
                 <h1>TOP CATEGORES</h1>
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime, provident!</p>
             </div>
             <div class="m-box-1-card">
-                <div class="card" id="card-1"></div>
-                <div class="card" id="card-2"></div>
-                <div class="card" id="card-3"></div>
+                <div class="card" id="card-1">
+                    <div class="card-text">
+                        <h2>coffee Mocha</h1>
+                        <div class="line"></div>
+                        <p>View More</p>
+                    </div>
+                </div>
+                <div class="card" id="card-2">
+                    <div class="card-text">
+                        <h2>Expresso Americano</h1>
+                        <div class="line"></div>
+                        <p>View More</p>
+                    </div>
+                </div>
+                <div class="card" id="card-3">
+                    <div class="card-text">
+                        <h2>cappuccino</h1>
+                        <div class="line"></div>
+                        <p>View More</p>
+                    </div>
+                </div>
             </div>
         </div>
 
-
+        <!-- Top Milk Shakes Section -->
         <div class="m-box-2">
             <div class="m-box-2-title">
                 <h1>TOP MILK SHAKES</h1>
@@ -140,6 +155,7 @@
             </div>
         </div>
 
+        <!-- Latest Blogs Section -->
         <div class="m-box-3">
             <div class="m-box-3-title">
                 <h1>LATEST BLOGS</h1>
@@ -175,8 +191,10 @@
     </div>
 
     <!-- MENU END -->
+    <!-- Footer Section -->
     <footer>
         <hr>
+        <!-- Footer Navigation Links Groups -->
         <div class="foo-box-1">
             <div class="foot" id="foot-1">
                 <h3>Products</h3>
@@ -205,6 +223,7 @@
                 <i class="fa-brands fa-youtube"></i>
             </div>
         </div>
+        <!-- Bottom Footer Legal Links -->
         <div class="foo-box-2">
             <div class="foo-bottom">
                 <h3>Data Settings</h3>
